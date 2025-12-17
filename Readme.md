@@ -325,10 +325,6 @@ python manage.py migrate
 
 Navigate to `http://localhost:8000/admin/` and login with superuser credentials.
 
-## 📝 License
-
-This project is licensed under the MIT License.
-
 ## 👨‍💻 Author
 
 Rubin
