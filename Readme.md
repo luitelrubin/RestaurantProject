@@ -308,12 +308,6 @@ python manage.py spectacular --color --file schema.yml
 
 ## 🔧 Development
 
-### Running Tests
-
-```bash
-python manage.py test
-```
-
 ### Making Migrations
 
 ```bash
